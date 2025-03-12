@@ -110,7 +110,7 @@ private:
     G4String fTargetMat;
     G4double fTargetDensityRatio;
     
-    G4double fScintillatorDetCenter;
+    G4double ScintillatorHouseCenter;
 
     G4int fRecoilDetNSeg;
     G4double fRecoilDetCenter;
@@ -137,6 +137,7 @@ private:
     G4bool fHyCalSDOn;
     G4bool fVirtualSDOn;
     G4bool fSciDetectorSDOn;
+    G4bool fSciVirtualSDOn;
 
     G4double fAttenuationLG;
     G4double fReflectanceLG;

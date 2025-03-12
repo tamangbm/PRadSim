@@ -511,7 +511,7 @@ void PRadPrimaryGenerator::GeneratePrimaryVertex(G4Event *anEvent)
         }
     }
 
-    double x = G4RandGauss::shoot(0, 0.08) * mm;
+    double x = G4RandGauss::shoot(0, 0.08) * mm; //0.08
     double y = G4RandGauss::shoot(0, 0.08) * mm;
     double z = GenerateZ();
 
