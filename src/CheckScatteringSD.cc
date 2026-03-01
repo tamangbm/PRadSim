@@ -82,7 +82,7 @@ void CheckScatteringSD::Initialize(G4HCofThisEvent *)
 
     Clear();
 }
-evgen/esepp/esepp.o
+
 
 //....oooOO0OOooo........oooOO0OOooo........oooOO0OOooo........oooOO0OOooo......
 
